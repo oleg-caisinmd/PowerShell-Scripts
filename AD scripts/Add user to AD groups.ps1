@@ -1,5 +1,5 @@
 ﻿$User = "user"
-$Groups = Get-Content "C:\Users\caotu\Desktop\script\groups.txt"
+$Groups = Get-Content "C:\Users\"
 
 foreach ($Group in $Groups) {
     try {

@@ -1,5 +1,5 @@
 ﻿# Ask for username
-$user = Read-Host "SCC254"
+$user = Read-Host ""
 
 # Get user info from Active Directory
 Get-ADUser -Identity $user -Properties PasswordLastSet |
