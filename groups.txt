@@ -1,0 +1,14 @@
+MSVP-VPN-XX-0100-Subscriber
+MSVP-VPN-XX-0200-Subscriber
+MSVP-VPN-XX-0300-Subscriber
+MSVP-VPN-XX-0400-Writer
+MSVP-VPN-XX-0400-Approver
+MSVP-VPN-XX-0400-Subscriber
+MSVP-VPN-XX-0500-Subscriber
+MSVP-VPN-XX-0600-Writer
+MSVP-VPN-XX-0600-Approver
+MSVP-VPN-XX-0600-Subscriber
+MSVP-VPN-XX-0700-Subscriber
+MSVP-VPN-XX-0901-01-Subscriber
+MSVP-VPN-XX-0901-01-00-Subscriber
+MSVP-VPN-XX-1000-Subscriber
